@@ -79,7 +79,7 @@ status:      Shipping clean code & building cool things 🚀
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/ArthurStore/ArthurStore/stats-output/stats.svg" height="170" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=ArthurStore&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=818CF8&text_color=E2E8F0" height="170" alt="GitHub Stats" />
   <img src="https://raw.githubusercontent.com/ArthurStore/ArthurStore/languages-output/languages.svg" height="170" alt="Top Languages" />
 </div>
 
